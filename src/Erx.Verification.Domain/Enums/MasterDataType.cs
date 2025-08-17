@@ -1,0 +1,30 @@
+﻿namespace Erx.Verification.Domain.Enums
+{
+    public enum MasterDataType
+    {
+        Gender,
+        IncomeRange,
+        InvestmentObjective,
+        MaritalStatus,
+        Occupation,
+        BusinessType,
+        JobTitle,
+        Relationship,
+        PepRelationship,
+        SourceOfIncome,
+        Title,
+        Country,
+        Nationality,
+        Bank,
+        BankBranch,
+        Province,
+        District,
+        SubDistrict,
+        ChannelOfService,
+        CustomerType,
+        EducationLevel,
+        UserChannel,
+        WalletFlag,
+        WalletType
+    }
+}

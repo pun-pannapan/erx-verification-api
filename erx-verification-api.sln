@@ -1,0 +1,81 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31727.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6A1B80CA-11E0-489B-BCFE-F693118F5E2F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{54E7E75C-98E2-468B-BA6A-50F87D6BA690}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Erx.Verification.Api", "src\Erx.Verification.Api\Erx.Verification.Api.csproj", "{BE525652-08DA-40C1-9113-36B28C13A8AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Erx.Verification.Api.UnitTests", "tests\Erx.Verification.Api.UnitTests\Erx.Verification.Api.UnitTests.csproj", "{726254BF-72CD-444C-86C4-B172FA361D64}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Erx.Verification.Application", "src\Erx.Verification.Application\Erx.Verification.Application.csproj", "{C48B3692-013E-4AA1-AF82-406E22777E2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Erx.Verification.Domain", "src\Erx.Verification.Domain\Erx.Verification.Domain.csproj", "{573AC2DA-D534-4083-B018-8E01FD8A2C1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Erx.Verification.Infrastructure", "src\Erx.Verification.Infrastructure\Erx.Verification.Infrastructure.csproj", "{5E6B54CC-90D8-4360-95ED-3F8C42CE8A96}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Erx.Verification.Application.UnitTests", "tests\Erx.Verification.Application.UnitTests\Erx.Verification.Application.UnitTests.csproj", "{1865567B-7D29-4730-B931-73E7210C0FDB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Erx.Verification.Domain.UnitTests", "tests\Erx.Verification.Domain.UnitTests\Erx.Verification.Domain.UnitTests.csproj", "{82C8E134-C11D-46D2-BBDE-2A202EB15AFA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Erx.Verification.Infrastructure.UnitTests", "tests\Erx.Verification.Infrastructure.UnitTests\Erx.Verification.Infrastructure.UnitTests.csproj", "{6EDCF41D-730B-4202-997E-CBAC74141992}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE525652-08DA-40C1-9113-36B28C13A8AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE525652-08DA-40C1-9113-36B28C13A8AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE525652-08DA-40C1-9113-36B28C13A8AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE525652-08DA-40C1-9113-36B28C13A8AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{726254BF-72CD-444C-86C4-B172FA361D64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{726254BF-72CD-444C-86C4-B172FA361D64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{726254BF-72CD-444C-86C4-B172FA361D64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{726254BF-72CD-444C-86C4-B172FA361D64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C48B3692-013E-4AA1-AF82-406E22777E2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C48B3692-013E-4AA1-AF82-406E22777E2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C48B3692-013E-4AA1-AF82-406E22777E2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C48B3692-013E-4AA1-AF82-406E22777E2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{573AC2DA-D534-4083-B018-8E01FD8A2C1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{573AC2DA-D534-4083-B018-8E01FD8A2C1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{573AC2DA-D534-4083-B018-8E01FD8A2C1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{573AC2DA-D534-4083-B018-8E01FD8A2C1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E6B54CC-90D8-4360-95ED-3F8C42CE8A96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E6B54CC-90D8-4360-95ED-3F8C42CE8A96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E6B54CC-90D8-4360-95ED-3F8C42CE8A96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E6B54CC-90D8-4360-95ED-3F8C42CE8A96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1865567B-7D29-4730-B931-73E7210C0FDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1865567B-7D29-4730-B931-73E7210C0FDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1865567B-7D29-4730-B931-73E7210C0FDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1865567B-7D29-4730-B931-73E7210C0FDB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82C8E134-C11D-46D2-BBDE-2A202EB15AFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82C8E134-C11D-46D2-BBDE-2A202EB15AFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82C8E134-C11D-46D2-BBDE-2A202EB15AFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82C8E134-C11D-46D2-BBDE-2A202EB15AFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6EDCF41D-730B-4202-997E-CBAC74141992}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EDCF41D-730B-4202-997E-CBAC74141992}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EDCF41D-730B-4202-997E-CBAC74141992}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EDCF41D-730B-4202-997E-CBAC74141992}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BE525652-08DA-40C1-9113-36B28C13A8AE} = {6A1B80CA-11E0-489B-BCFE-F693118F5E2F}
+		{726254BF-72CD-444C-86C4-B172FA361D64} = {54E7E75C-98E2-468B-BA6A-50F87D6BA690}
+		{C48B3692-013E-4AA1-AF82-406E22777E2F} = {6A1B80CA-11E0-489B-BCFE-F693118F5E2F}
+		{573AC2DA-D534-4083-B018-8E01FD8A2C1D} = {6A1B80CA-11E0-489B-BCFE-F693118F5E2F}
+		{5E6B54CC-90D8-4360-95ED-3F8C42CE8A96} = {6A1B80CA-11E0-489B-BCFE-F693118F5E2F}
+		{1865567B-7D29-4730-B931-73E7210C0FDB} = {54E7E75C-98E2-468B-BA6A-50F87D6BA690}
+		{82C8E134-C11D-46D2-BBDE-2A202EB15AFA} = {54E7E75C-98E2-468B-BA6A-50F87D6BA690}
+		{6EDCF41D-730B-4202-997E-CBAC74141992} = {54E7E75C-98E2-468B-BA6A-50F87D6BA690}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0BA418BD-896C-4677-AADC-574C1A3A0096}
+	EndGlobalSection
+EndGlobal
